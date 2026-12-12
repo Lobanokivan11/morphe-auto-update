@@ -68,6 +68,8 @@ patches-version = "dev"
 [DaydreamKeyboard-patapon888]
 app-name = "DaydreamKeyboard"
 build-mode = "both"
+arch = "arm64-v8a"
+dpi = "nodpi"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/daydream-keyboard-daydream"
 enable-update-checks = false
 patches-source = "patapon888/morphe-patches"
@@ -79,6 +81,8 @@ patches-version = "dev"
 [Daydream-patapon888]
 app-name = "Daydream"
 build-mode = "both"
+arch = "arm64-v8a"
+dpi = "nodpi"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/daydream-daydream"
 enable-update-checks = false
 patches-source = "patapon888/morphe-patches"
