@@ -45,7 +45,6 @@ patches-version = "dev"
 [vrcore-patapon888]
 app-name = "vrcore"
 build-mode = "both"
-arch = "both"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/google-vr-services"
 enable-update-checks = false
 patches-source = "patapon888/morphe-patches"
@@ -57,7 +56,7 @@ patches-version = "dev"
 [YouTubeVR-patapon888]
 app-name = "YouTubeVR"
 build-mode = "both"
-arch = "both"
+arch = "arm64-v8a"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube-vr-daydream"
 enable-update-checks = false
 patches-source = "patapon888/morphe-patches"
@@ -69,7 +68,6 @@ patches-version = "dev"
 [DaydreamKeyboard-patapon888]
 app-name = "DaydreamKeyboard"
 build-mode = "both"
-arch = "both"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/daydream-keyboard-daydream"
 enable-update-checks = false
 patches-source = "patapon888/morphe-patches"
@@ -81,7 +79,6 @@ patches-version = "dev"
 [Daydream-patapon888]
 app-name = "Daydream"
 build-mode = "both"
-arch = "both"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/daydream-daydream"
 enable-update-checks = false
 patches-source = "patapon888/morphe-patches"
