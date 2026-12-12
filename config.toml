@@ -42,6 +42,52 @@ rv-brand = "hxreborn"
 cli-version = "dev"
 patches-version = "dev"
 
+[vrcore-patapon888]
+app-name = "vrcore"
+build-mode = "both"
+arch = "both"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/google-vr-services"
+enable-update-checks = true
+patches-source = "patapon888/morphe-patches"
+cli-source = "MorpheApp/morphe-desktop"
+rv-brand = "patapon888"
+cli-version = "dev"
+patches-version = "dev"
+
+[YouTubeVR-patapon888]
+app-name = "YouTubeVR"
+build-mode = "both"
+arch = "both"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube-vr-daydream"
+enable-update-checks = true
+patches-source = "patapon888/morphe-patches"
+cli-source = "MorpheApp/morphe-desktop"
+rv-brand = "patapon888"
+cli-version = "dev"
+patches-version = "dev"
+
+[DaydreamKeyboard-patapon888]
+app-name = "DaydreamKeyboard"
+build-mode = "both"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/daydream-keyboard-daydream"
+enable-update-checks = true
+patches-source = "patapon888/morphe-patches"
+cli-source = "MorpheApp/morphe-desktop"
+rv-brand = "patapon888"
+cli-version = "dev"
+patches-version = "dev"
+
+[Daydream-patapon888]
+app-name = "Daydream"
+build-mode = "both"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/daydream-daydream"
+enable-update-checks = true
+patches-source = "patapon888/morphe-patches"
+cli-source = "MorpheApp/morphe-desktop"
+rv-brand = "patapon888"
+cli-version = "dev"
+patches-version = "dev"
+
 [Nova-rushiranpise]
 app-name = "Nova"
 build-mode = "both"
