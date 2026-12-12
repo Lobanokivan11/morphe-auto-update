@@ -87,18 +87,6 @@ rv-brand = "patapon888"
 cli-version = "dev"
 patches-version = "dev"
 
-[Nova-rushiranpise]
-app-name = "Nova"
-build-mode = "both"
-arch = "both"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/instabridge-sweden-ab/nova-launcher"
-enable-update-checks = false
-patches-source = "rushiranpise/morphe-patches"
-cli-source = "MorpheApp/morphe-desktop"
-rv-brand = "rushiranpise"
-cli-version = "dev"
-patches-version = "dev"
-
 [Music-Morphe]
 app-name = "Music"
 build-mode = "both"
