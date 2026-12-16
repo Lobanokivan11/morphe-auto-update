@@ -1,6 +1,6 @@
 {
-  "version": "v9.50.51 (patches dev.3.mpp)",
-  "versionCode": 71,
-  "zipUrl": "https://github.com/Lobanokivan11/morphe-auto-update/releases/download/71/music-morphe-module-v9.50.51-arm-v7a.zip",
+  "version": "v9.50.51 (patches dev.4.mpp)",
+  "versionCode": 72,
+  "zipUrl": "https://github.com/Lobanokivan11/morphe-auto-update/releases/download/72/music-morphe-module-v9.50.51-arm-v7a.zip",
   "changelog": "https://raw.githubusercontent.com/Lobanokivan11/morphe-auto-update/update/build.md"
 }
