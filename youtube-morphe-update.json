@@ -1,6 +1,6 @@
 {
-  "version": "v21.50.524 (patches 2.7.0.mpp)",
-  "versionCode": 90,
-  "zipUrl": "https://github.com/Lobanokivan11/morphe-auto-update/releases/download/90/youtube-morphe-module-v21.50.524-all.zip",
+  "version": "v21.50.524 (patches dev.1.mpp)",
+  "versionCode": 91,
+  "zipUrl": "https://github.com/Lobanokivan11/morphe-auto-update/releases/download/91/youtube-morphe-module-v21.50.524-all.zip",
   "changelog": "https://raw.githubusercontent.com/Lobanokivan11/morphe-auto-update/update/build.md"
 }
