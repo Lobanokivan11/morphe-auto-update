@@ -17,7 +17,7 @@ rv-brand = "Morphe"
 version = "experimental"
 cli-version = "dev"
 patches-version = "dev"
-included-patches = "'Network proxy' 'Open shared links'"
+included-patches = "'Network proxy' 'Shorts seekbar position' 'Open shared links'"
 
 [GPhotos-DeVanced]
 app-name = "GPhotos"
@@ -48,7 +48,7 @@ build-mode = "both"
 arch = "both"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube-music"
 enable-update-checks = true
-included-patches = "'Network proxy' 'Open other music player links' 'Smart loudness control'"
+included-patches = "'Network proxy' 'Open other music player links' 'Manual song replacement' 'Smart loudness control'"
 patches-source = "MorpheApp/morphe-patches"
 cli-source = "MorpheApp/morphe-desktop"
 rv-brand = "Morphe"
