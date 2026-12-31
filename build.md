@@ -1,3 +1,4 @@
+GPhotos-DeVanced: 8.2.1.1030128190  
 Music-Morphe (arm64-v8a): 9.51.51  
 Music-Morphe (arm-v7a): 9.51.51  
 Psiphon-hxreborn: 2.5.18  
@@ -8,13 +9,13 @@ Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and
 
 [revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)
   
-Patches: hxreborn/morphe-patches/patches-1.119.0-dev.1.mpp  
-[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.119.0-dev.1)
+Patches: hxreborn/morphe-patches/patches-1.119.0-dev.3.mpp  
+[Changelog](https://github.com/hxreborn/morphe-patches/releases/tag/v1.119.0-dev.3)
 
 Patches: MorpheApp/morphe-patches/patches-2.9.0-dev.8.mpp  
 [Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.8)
 
-CLI: MorpheApp/morphe-desktop/morphe-desktop-2.10.0-dev.5-all.jar    
+Patches: RookieEnough/De-Vanced/patches-2.0.1.mpp  
+[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v2.0.1)
 
-Skipped:  
-Patches: RookieEnough/De-Vanced/patches-2.0.1-dev.1.mpp    
+CLI: MorpheApp/morphe-desktop/morphe-desktop-2.10.0-dev.5-all.jar    
